@@ -1,8 +1,8 @@
 # Skyhawk — Ring Runner
 
 [![make.fun · best-flight-game-20261126-0057](https://make.fun/badge/best-flight-game-20261126-0057.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
-[![rank](https://make.fun/badge/best-flight-game-20261126-0057/cube-666/skyhawk-ring-runner/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057/leaderboard)
-[![reward](https://make.fun/badge/best-flight-game-20261126-0057/cube-666/skyhawk-ring-runner/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
+[![rank](https://make.fun/badge/best-flight-game-20261126-0057/Cube-666/best-flight-game-20261126-0057/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057/leaderboard)
+[![reward](https://make.fun/badge/best-flight-game-20261126-0057/Cube-666/best-flight-game-20261126-0057/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
 
 A complete flight game in the browser: chase view over a dawn valley, a jet that
 answers the stick, rings to thread, fuel to mind, and a runway to bring her home
